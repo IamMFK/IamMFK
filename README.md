@@ -26,6 +26,23 @@
 
 <br><hr><br>
 
+<!-- Road -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/IamMFK/road/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Road - جاده" />
+  <h3>Road (جاده)</h3>
+  <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
+    از بین ترافیک عبور کنید، حواستان به سوخت و سلامت وسیله باشد و در توقفگاه‌ها وسیله‌تان را تعمیر یا ارتقا دهید. در سفر ۱۲ مرحله‌ای به مقصد برسید یا در حالت بی‌پایان رکورد مسافت‌تان را بهتر کنید.
+  </p>
+  <p>
+    <a href="https://iammfk.github.io/road/"><strong>▶ اجرای آنلاین</strong></a>
+    ·
+    <a href="https://github.com/IamMFK/road">سورس کد</a>
+  </p>
+</div>
+
+<br><hr><br>
+
+
 <!-- Bubble Shooter -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/IamMFK/bubble-shooter/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Bubble Shooter" />
