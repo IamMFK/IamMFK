@@ -4,12 +4,8 @@ on:
   workflow_call:
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
       - name: Checkout game repository
@@ -56,29 +52,3 @@ jobs:
               html,
               count=1,
               flags=re.IGNORECASE,
-          )
-          if not count:
-              raise SystemExit("index.html must contain a closing </head> tag")
-
-          (output / "index.html").write_text(html, encoding="utf-8")
-          (output / "version.json").write_text(
-              json.dumps({"version": os.environ["GITHUB_SHA"]}) + "\n",
-              encoding="utf-8",
-          )
-          PY
-
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload Artifact
-        uses: actions/upload-pages-artifact@v4
-        with:
-          name: github-pages
-          path: ${{ runner.temp }}/game-site
-
-      - name: Deploy
-        id: deployment
-        uses: actions/deploy-pages@v4
-        with:
-          artifact_name: github-pages
-
