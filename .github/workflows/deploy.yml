@@ -1,0 +1,80 @@
+name: Deploy Game to GitHub Pages
+
+on:
+  workflow_call:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout game repository
+        uses: actions/checkout@v6
+
+      - name: Generate version and inject version check
+        run: |
+          mkdir -p "$RUNNER_TEMP/game-site"
+
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          from pathlib import Path
+
+          output = Path(os.environ["RUNNER_TEMP"]) / "game-site"
+          html = Path("index.html").read_text(encoding="utf-8")
+
+          script = """
+          <script>
+          (async () => {
+              try {
+                  const response = await fetch('./version.json', { cache: 'no-store' });
+                  if (!response.ok) return;
+
+                  const { version } = await response.json();
+                  if (typeof version !== 'string' || !version) return;
+
+                  const url = new URL(window.location.href);
+                  if (url.searchParams.get('v') !== version) {
+                      url.searchParams.set('v', version);
+                      window.location.replace(url.toString());
+                  }
+              } catch (error) {
+                  console.warn('Version check failed:', error);
+              }
+          })();
+          </script>
+          """
+
+          html, count = re.subn(
+              r"</head\s*>",
+              lambda match: script + match[0],
+              html,
+              count=1,
+              flags=re.IGNORECASE,
+          )
+          if not count:
+              raise SystemExit("index.html must contain a closing </head> tag")
+
+          (output / "index.html").write_text(html, encoding="utf-8")
+          (output / "version.json").write_text(
+              json.dumps({"version": os.environ["GITHUB_SHA"]}) + "\n",
+              encoding="utf-8",
+          )
+          PY
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/game-site
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
