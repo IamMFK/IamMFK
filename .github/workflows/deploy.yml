@@ -12,43 +12,72 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Generate version and inject version check
-        run: |
-          mkdir -p "$RUNNER_TEMP/game-site"
+        env:
+          VERSION_SCRIPT: |
+            <script>
+            (async () => {
+                try {
+                    const response = await fetch('./version.json', { cache: 'no-store' });
+                    if (!response.ok) return;
 
-          python3 - <<'PY'
+                    const { version } = await response.json();
+                    if (typeof version !== 'string' || !version) return;
+
+                    const url = new URL(window.location.href);
+                    if (url.searchParams.get('v') !== version) {
+                        url.searchParams.set('v', version);
+                        window.location.replace(url.toString());
+                    }
+                } catch (error) {
+                    console.warn('Version check failed:', error);
+                }
+            })();
+            </script>
+        run: |
+          python3 -c '
           import json
           import os
           import re
           from pathlib import Path
 
           output = Path(os.environ["RUNNER_TEMP"]) / "game-site"
+          output.mkdir(parents=True, exist_ok=True)
+
           html = Path("index.html").read_text(encoding="utf-8")
+          head_end = re.search(r"</head\s*>", html, flags=re.IGNORECASE)
+          if head_end is None:
+              raise SystemExit("index.html must contain a closing </head> tag")
 
-          script = """
-          <script>
-          (async () => {
-              try {
-                  const response = await fetch('./version.json', { cache: 'no-store' });
-                  if (!response.ok) return;
+          pos = head_end.start()
+          html = html[:pos] + os.environ["VERSION_SCRIPT"] + html[pos:]
+          (output / "index.html").write_text(html, encoding="utf-8")
 
-                  const { version } = await response.json();
-                  if (typeof version !== 'string' || !version) return;
+          version = {"version": os.environ["GITHUB_SHA"]}
+          (output / "version.json").write_text(
+              json.dumps(version) + "\n", encoding="utf-8"
+          )
+          '
 
-                  const url = new URL(window.location.href);
-                  if (url.searchParams.get('v') !== version) {
-                      url.searchParams.set('v', version);
-                      window.location.replace(url.toString());
-                  }
-              } catch (error) {
-                  console.warn('Version check failed:', error);
-              }
-          })();
-          </script>
-          """
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
 
-          html, count = re.subn(
-              r"</head\s*>",
-              lambda match: script + match[0],
-              html,
-              count=1,
-              flags=re.IGNORECASE,
+      - name: Upload Artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/game-site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages
