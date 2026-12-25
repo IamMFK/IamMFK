@@ -29,7 +29,8 @@
 <!-- Light -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/IamMFK/light/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Light - نور" />
-  <strong>Light (نور)</strong>
+  
+  strong>Light (نور)</strong>
   <p><sub>Puzzle · Logic</sub></p>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
     چراغ‌ها را روی ریل جابه‌جا کنید تا سایهٔ دیوارها تغییر کند و راه ربات تا خروج باز شود. در ۴۰ مرحله، از معماهای تک‌چراغه به چالش‌هایی برسید که مسیر فقط با نور هر دو چراغ روشن می‌شود.
@@ -46,6 +47,7 @@
 <!-- Road -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/IamMFK/road/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Road - جاده" />
+  
   <strong>Road (جاده)</strong>
   <p><sub>Driving · Arcade</sub></p>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
@@ -63,6 +65,7 @@
 <!-- Bubble Shooter -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/IamMFK/bubble-shooter/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Bubble Shooter" />
+  
   <strong>Bubble Shooter</strong>
   <p><sub>Puzzle · Arcade</sub></p>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
@@ -80,6 +83,7 @@
 <!-- Word Guess -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/IamMFK/word-guess/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Word Guess - حدس کلمه" />
+  
   <strong>Word Guess (حدس کلمه)</strong>
   <p><sub>Word · Puzzle</sub></p>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
@@ -97,6 +101,7 @@
 <!-- Gozar -->
 <div align="center">
 <img src="https://raw.githubusercontent.com/IamMFK/gozar/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Gozar - گذر" />
+ 
   <strong>Gozar (گذر)</strong>
   <p><sub>Endless Runner · Arcade</sub></p>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
@@ -114,6 +119,7 @@
 <!-- Memory -->
 <div align="center">
 <img src="https://raw.githubusercontent.com/IamMFK/memory/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Memory - حافظه" />
+ 
   <strong>Memory (حافظه)</strong>
   <p><sub>Memory · Card Matching</sub></p>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
@@ -131,6 +137,7 @@
 <!-- Maze -->
 <div align="center">
 <img src="https://raw.githubusercontent.com/IamMFK/maze/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Maze - هزارتو" />
+  
   <strong>Maze (هزارتو)</strong>
   <p><sub>Puzzle · Maze</sub></p>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
@@ -148,6 +155,7 @@
 <!-- Ragbar -->
 <div align="center">
 <img src="https://raw.githubusercontent.com/IamMFK/ragbar/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Ragbar - رگبار" />
+  
   <strong>Ragbar (رگبار)</strong>
   <p><sub>Action · Survival</sub></p>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
@@ -165,6 +173,7 @@
 <!-- Snake -->
 <div align="center">
 <img src="https://raw.githubusercontent.com/IamMFK/snake/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Snake - مار" />
+  
   <strong>Snake (مار)</strong>
   <p><sub>Arcade · Classic</sub></p>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
@@ -182,6 +191,7 @@
 <!-- Snakes and Ladders -->
 <div align="center">
 <img src="https://raw.githubusercontent.com/IamMFK/snakes-and-ladders/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Snakes and Ladders - مار و پله" />
+
   <strong>Snakes and Ladders (مار و پله)</strong>
   <p><sub>Board Game · Casual</sub></p>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
