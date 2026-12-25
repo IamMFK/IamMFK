@@ -26,6 +26,22 @@
 
 <br><hr><br>
 
+<!-- Light -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/IamMFK/light/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Light - نور" />
+  <h3>Light (نور)</h3>
+  <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
+    چراغ‌ها را روی ریل جابه‌جا کنید تا سایهٔ دیوارها تغییر کند و راه ربات تا خروج باز شود. در ۴۰ مرحله، از معماهای تک‌چراغه به چالش‌هایی برسید که مسیر فقط با نور هر دو چراغ روشن می‌شود.
+  </p>
+  <p>
+    <a href="https://iammfk.github.io/light/"><strong>▶ اجرای آنلاین</strong></a>
+    ·
+    <a href="https://github.com/IamMFK/light">سورس کد</a>
+  </p>
+</div>
+
+<br><hr><br>
+
 <!-- Road -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/IamMFK/road/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Road - جاده" />
