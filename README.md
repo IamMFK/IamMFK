@@ -29,9 +29,7 @@
 <!-- Light -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/IamMFK/light/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Light - نور" />
-  
- <strong>Light (نور)</strong>
-  <p><sub>Puzzle · Logic</sub></p>
+  <h3>Light (نور)</h3>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
     چراغ‌ها را روی ریل جابه‌جا کنید تا سایهٔ دیوارها تغییر کند و راه ربات تا خروج باز شود. در ۴۰ مرحله، از معماهای تک‌چراغه به چالش‌هایی برسید که مسیر فقط با نور هر دو چراغ روشن می‌شود.
   </p>
@@ -47,9 +45,7 @@
 <!-- Road -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/IamMFK/road/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Road - جاده" />
-  
-  <strong>Road (جاده)</strong>
-  <p><sub>Driving · Arcade</sub></p>
+  <h3>Road (جاده)</h3>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
     از بین ترافیک عبور کنید، حواستان به سوخت و سلامت وسیله باشد و در توقفگاه‌ها وسیله‌تان را تعمیر یا ارتقا دهید. در سفر ۱۲ مرحله‌ای به مقصد برسید یا در حالت بی‌پایان رکورد مسافت‌تان را بهتر کنید.
   </p>
@@ -62,12 +58,11 @@
 
 <br><hr><br>
 
+
 <!-- Bubble Shooter -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/IamMFK/bubble-shooter/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Bubble Shooter" />
-  
-  <strong>Bubble Shooter</strong>
-  <p><sub>Puzzle · Arcade</sub></p>
+  <h3>Bubble Shooter</h3>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
     نشانه بگیرید و حباب‌های هم‌رنگ را کنار هم بزنید تا حذف شوند. در حالت کلاسیک ۵۰ مرحله را پشت سر بگذارید یا در حالت بی‌پایان، پیش از رسیدن حباب‌ها به خط خطر، ردیف‌های تازه را پاک کنید.
   </p>
@@ -83,9 +78,7 @@
 <!-- Word Guess -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/IamMFK/word-guess/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Word Guess - حدس کلمه" />
-  
-  <strong>Word Guess (حدس کلمه)</strong>
-  <p><sub>Word · Puzzle</sub></p>
+  <h3>Word Guess (حدس کلمه)</h3>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
     همراه با ربات «نوا»، حروف را کشف کنید و واژه‌های پنهان را بسازید. یک ماجراجویی فضایی با پشتیبانی از فارسی و انگلیسی، سفر ۳۰ مرحله‌ای در ۵ سیاره و چالش زمان‌دار ۱۲۰ ثانیه‌ای.
   </p>
@@ -101,9 +94,7 @@
 <!-- Gozar -->
 <div align="center">
 <img src="https://raw.githubusercontent.com/IamMFK/gozar/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Gozar - گذر" />
- 
-  <strong>Gozar (گذر)</strong>
-  <p><sub>Endless Runner · Arcade</sub></p>
+  <h3>Gozar (گذر)</h3>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
     یک بازی رانر بی‌پایان (Endless Runner) با قابلیت چرخش دنیاها، تغییر فصل‌ها و گذر زمان شبانه‌روز. با محیط‌های متنوع و مکانیک‌های روان.
   </p>
@@ -119,9 +110,7 @@
 <!-- Memory -->
 <div align="center">
 <img src="https://raw.githubusercontent.com/IamMFK/memory/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Memory - حافظه" />
- 
-  <strong>Memory (حافظه)</strong>
-  <p><sub>Memory · Card Matching</sub></p>
+  <h3>Memory (حافظه)</h3>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
     کارت‌های هم‌شکل را پیدا کنید و حافظه خود را بسنجید. دارای کمپین ۵۰ مرحله‌ای، رقابت با حریف مجازی، بازی چندنفره و ۱۰ تم گرافیکی متنوع.
   </p>
@@ -138,8 +127,7 @@
 <div align="center">
 <img src="https://raw.githubusercontent.com/IamMFK/maze/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Maze - هزارتو" />
   
-  <strong>Maze (هزارتو)</strong>
-  <p><sub>Puzzle · Maze</sub></p>
+  <h3>Maze (هزارتو)</h3>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
     راه خروج از هزارتو را پیدا کنید و مراحل مختلف را پشت سر بگذارید. یک بازی معمایی ساده با طراحی پیکسلی.
   </p>
@@ -155,9 +143,8 @@
 <!-- Ragbar -->
 <div align="center">
 <img src="https://raw.githubusercontent.com/IamMFK/ragbar/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Ragbar - رگبار" />
-  
-  <strong>Ragbar (رگبار)</strong>
-  <p><sub>Action · Survival</sub></p>
+ 
+  <h3>Ragbar (رگبار)</h3>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
     یک بازی مرورگری سرگرم‌کننده با گیم‌پلی ساده و مناسب برای چند دقیقه بازی در اوقات فراغت.
   </p>
@@ -173,9 +160,8 @@
 <!-- Snake -->
 <div align="center">
 <img src="https://raw.githubusercontent.com/IamMFK/snake/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Snake - مار" />
-  
-  <strong>Snake (مار)</strong>
-  <p><sub>Arcade · Classic</sub></p>
+
+  <h3>Snake (مار)</h3>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
     نسخه‌ای مدرن از بازی کلاسیک مار با تم آبی و تمرکز بر حرکت روان و تجربه بازی ساده و لذت‌بخش.
   </p>
@@ -191,9 +177,8 @@
 <!-- Snakes and Ladders -->
 <div align="center">
 <img src="https://raw.githubusercontent.com/IamMFK/snakes-and-ladders/main/.github/assets/preview.png" width="550px" style="max-width: 100%; border-radius: 8px;" alt="Snakes and Ladders - مار و پله" />
-
-  <strong>Snakes and Ladders (مار و پله)</strong>
-  <p><sub>Board Game · Casual</sub></p>
+  
+  <h3>Snakes and Ladders (مار و پله)</h3>
   <p dir="rtl" style="max-width: 600px; margin: 0 auto;">
     تاس بیندازید، از نردبان‌ها بالا بروید و مراقب مارها باشید. امکان بازی انفرادی در برابر کامپیوتر یا بازی چندنفره.
   </p>
